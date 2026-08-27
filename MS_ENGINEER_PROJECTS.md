@@ -7,12 +7,12 @@ Most repositories are currently managed as **Private** for learning records.
 
 ### 1. 管理画面付きポートフォリオサイト
 
-* [notchi_section_6-5](https://github.com/nozomiota626/notchi_section_6-5) My portfolio site with an admin dashboard.
+* [notchi_section_6-5](https://github.com/nozomiota/notchi_section_6-5) My portfolio site with an admin dashboard.
   
 
 ### 2. 家計簿アプリ
  
-* [notchi_section_5](https://github.com/nozomiota626/notchi_section_5) A household budget app
+* [notchi_section_5](https://github.com/nozomiota/notchi_section_5) A household budget app
 
 
 ---
@@ -24,7 +24,7 @@ Most repositories are currently managed as **Private** for learning records.
 共働き家庭・仕事復帰を控えた保護者向けに、保育園・こども園の「復職後の保護者負担」を検索・比較できるWebアプリ
 
 * 👥🌱[team-A_section9(organization)](https://github.com/ms-engineer-bc26-04/team-A_section9)
-* 👩‍💻🌱[team-A_section9](https://github.com/nozomiota626/team-A_section9)
+* 👩‍💻🌱[team-A_section9](https://github.com/nozomiota/team-A_section9)
 
   A web application for working parents and parents returning to work, designed to search and compare nursery schools and certified childcare centers based on the real-life burden on guardians after returning to work.
   
@@ -33,7 +33,7 @@ Most repositories are currently managed as **Private** for learning records.
 
 飲食店での「個別会計の手間」を解消するQR個別会計アプリ
 
-* 🍻[team-D_section8](https://github.com/nozomiota626/team-D_section8)
+* 🍻[team-D_section8](https://github.com/nozomiota/team-D_section8)
   A QR-based individual payment application designed to reduce the hassle of splitting payments at restaurants.
   
 
@@ -41,7 +41,7 @@ Most repositories are currently managed as **Private** for learning records.
 
 Ms.Engineer生の学習継続を支える記録アプリ
 
-* 📖 [team-C_section7](https://github.com/nozomiota626/team-C_section7)
+* 📖 [team-C_section7](https://github.com/nozomiota/team-C_section7)
   A learning record application designed to support Ms.Engineer students in continuing their studies.
  
 
@@ -56,13 +56,13 @@ Ms.Engineer生の学習継続を支える記録アプリ
 In Section 6, I learned GitHub workflow, repository management, and application structure through exercises and portfolio site development.
 
 
-* [github-practice](https://github.com/nozomiota626/github-practice)
+* [github-practice](https://github.com/nozomiota/github-practice)
   Preparation and practice for Section 6.
 
-* [notchi_section_6-0](https://github.com/nozomiota626/notchi_section_6-0)
+* [notchi_section_6-0](https://github.com/nozomiota/notchi_section_6-0)
   GitHub practice exercises for Section 6.
 
-* [notchi_section_6-5](https://github.com/nozomiota626/notchi_section_6-5)
+* [notchi_section_6-5](https://github.com/nozomiota/notchi_section_6-5)
   A portfolio site with an admin dashboard.
 
 ---
@@ -78,17 +78,17 @@ From Section 3 to Section 5, I developed a household budget app step by step whi
 
 **フロントエンド**
 
-* [notchi_section_3-1](https://github.com/nozomiota626/notchi_section_3-1)
+* [notchi_section_3-1](https://github.com/nozomiota/notchi_section_3-1)
   Built the UI for a household budget app with React.
 
-* [notchi_section_3-4](https://github.com/nozomiota626/notchi_section_3-4)
+* [notchi_section_3-4](https://github.com/nozomiota/notchi_section_3-4)
   Rebuilt the household budget app originally created with React using Next.js.
 
 ### 🌼 Section 4：Backend
 
 **バックエンド**
 
-* [notchi_section_4-1](https://github.com/nozomiota626/notchi_section_4-1)
+* [notchi_section_4-1](https://github.com/nozomiota/notchi_section_4-1)
   REST API design, Express.js API server implementation, logging, container debugging, validation, and database integration.
 
 
@@ -97,21 +97,21 @@ From Section 3 to Section 5, I developed a household budget app step by step whi
 **品質保証**
 
 
-* [notchi_section_5](https://github.com/nozomiota626/notchi_section_5)
+* [notchi_section_5](https://github.com/nozomiota/notchi_section_5)
   Introduced ESLint and Prettier, and wrote unit and API tests using Vitest.
 
 ---
 
 ### 🐳 Section 2
 
-* [notchi_section_2-2](https://github.com/nozomiota626/notchi_section_2-2)
-* [notchi_section_2-3](https://github.com/nozomiota626/notchi_section_2-3)
-* [notchi_section_2-4](https://github.com/nozomiota626/notchi_section_2-4)
-* [notchi_section_2-5](https://github.com/nozomiota626/notchi_section_2-5)
+* [notchi_section_2-2](https://github.com/nozomiota/notchi_section_2-2)
+* [notchi_section_2-3](https://github.com/nozomiota/notchi_section_2-3)
+* [notchi_section_2-4](https://github.com/nozomiota/notchi_section_2-4)
+* [notchi_section_2-5](https://github.com/nozomiota/notchi_section_2-5)
 
 ### 🚴 Section 1
 
-* [notchi_section_1-5](https://github.com/nozomiota626/notchi_section_1-5)
+* [notchi_section_1-5](https://github.com/nozomiota/notchi_section_1-5)
 
 ---
 

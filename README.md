@@ -80,7 +80,7 @@ I developed both the frontend and backend, including authentication, database in
   <a href="https://notchi-portfolio.vercel.app/">
     <img src="https://img.shields.io/badge/Live_Demo-View_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Live Demo" />
   </a>
-  <a href="https://github.com/nozomiota626/notchi_section_6-5">
+  <a href="https://github.com/nozomiota/notchi_section_6-5">
     <img src="https://img.shields.io/badge/Repository-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio Repository" />
   </a>
 </p>
